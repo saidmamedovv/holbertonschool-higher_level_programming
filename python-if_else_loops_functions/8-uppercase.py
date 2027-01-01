@@ -4,3 +4,4 @@ def uppercase(str):
         if ord(str[i]) > 96:
             c = chr(ord(str[i]) - 32)
         print('{}'.format(c), end = '')
+    print('')
