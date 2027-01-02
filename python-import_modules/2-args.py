@@ -9,4 +9,4 @@ if __name__ == "__main__":
         print(len(sys.argv)-1, 'arguments:')
     for i in range(len(sys.argv)):
         if i > 0:
-            print('{}: {}'.format(i,sys.argv[i]))
+            print('{}: {}'.format(i, sys.argv[i]))
